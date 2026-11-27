@@ -45,7 +45,7 @@ O agente resolve a necessidade do cliente, e não só a busca: descobre a peça 
 | Componente | Papel |
 |---|---|
 | **Gemini** (`gemini-3.1-flash-lite`) | Decide qual ferramenta chamar e com quais argumentos |
-| **Ciclo ReAct "na mão"** | Decisão → ação → observação, sem framework de agentes |
+| **Ciclo ReAct** | Decisão → ação → observação, sem framework de agentes |
 | **Servidor MCP** (`servidor_mcp.py`) | Expõe as ferramentas por stdio |
 | **Cliente MCP** | Descobre as ferramentas, valida os argumentos pelo esquema e chama o servidor |
 | **`dados.py`** | Catálogo sintético (23 peças, 14 veículos) e glossário de sinônimos (16 grupos, 42 termos) |
